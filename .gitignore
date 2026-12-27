@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env*
+*.zip
+*.log
+*.tfstate*
+.terraform/
+policy.json

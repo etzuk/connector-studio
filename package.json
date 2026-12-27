@@ -1,0 +1,37 @@
+{
+  "name": "connector-studio-local",
+  "private": true,
+  "version": "0.1.0-rc.1",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node build.mjs && node serve.mjs",
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.js",
+    "ui": "node tests/smoke.mjs",
+    "demo": "node demo.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "@noble/hashes": "2.5.1",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "lucide-react": "1.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  },
+  "imports": {
+    "#templates": {
+      "browser": "./src/browser.js",
+      "default": "./src/node.js"
+    }
+  }
+}

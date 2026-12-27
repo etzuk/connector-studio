@@ -1,0 +1,16 @@
+{
+  "tools": [
+    {
+      "name": "weekly_sales",
+      "inputSchema": {"type":"object","properties":{}},
+      "outputSchema": {"type":"object","properties":{
+         "totalSales":{"type":"number"},
+         "dashboardLink":{"type":"string"},
+         "priceSensitivity":{"type":"string"},
+         "customerEmail":{"type":"string"},
+         "items":{"type":"array","items":{"type":"object","properties":{"margin":{"type":"number"},"trace":{"type":"string"}}}}
+      }}
+    },
+    {"name":"inventory_summary","inputSchema":{"type":"object","properties":{}},"outputSchema":{"type":"object","properties":{"availableUnits":{"type":"integer"},"supplierCost":{"type":"number"}}}}
+  ]
+}

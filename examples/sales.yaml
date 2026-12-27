@@ -1,0 +1,23 @@
+openapi: 3.1.0
+info: {title: Synthetic retail, version: '1'}
+paths:
+  /reports:
+    get:
+      operationId: sales_totals
+      responses:
+        '200':
+          description: Weekly report
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  totalSales: {type: number}
+                  customerEmail: {type: string}
+                  priceSensitivity: {type: number}
+                  items:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        margin: {type: number}

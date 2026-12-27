@@ -1,0 +1,201 @@
+.connector-studio {
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.connector-studio
+  :is(.cs-system, .cs-bar, .cs-tool, .cs-row, .cs-steps, button, a) {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.connector-studio :is(.cs-system, .cs-tool) {
+  justify-content: space-between;
+}
+.connector-studio .cs-system {
+  background: var(--navy);
+  color: white;
+  border-radius: 16px;
+  padding: 20px 24px;
+}
+.connector-studio .cs-system span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+.connector-studio .cs-system label {
+  max-width: 100%;
+  margin: 0;
+}
+.connector-studio .cs-bar {
+  margin: 18px 0;
+}
+.connector-studio .cs-bar strong {
+  margin-right: auto;
+}
+.connector-studio fieldset {
+  border: 0;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+}
+.connector-studio article {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: clamp(14px, 3vw, 28px);
+  margin: 14px 0;
+}
+.connector-studio :is(button, a) {
+  border-radius: 10px;
+  background: white;
+  color: var(--blue-dark);
+  font-size: 13px;
+  border: 1px solid var(--border);
+  font-weight: 650;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+.connector-studio button:hover {
+  border-color: var(--blue);
+}
+.connector-studio :is(.cs-primary, [aria-current="step"]) {
+  background: var(--blue);
+  color: white;
+  border-color: var(--blue);
+}
+.connector-studio button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+.connector-studio h2 {
+  font-size: 20px;
+  margin: 14px 0 5px;
+}
+.connector-studio p {
+  color: var(--muted);
+  margin: 6px 0 14px;
+}
+.connector-studio [role="alert"] {
+  color: #a62323;
+}
+.connector-studio :is(.cs-tool, .cs-field) {
+  border-top: 1px solid var(--border);
+  padding: 13px 0;
+}
+.connector-studio label {
+  font-size: 13px;
+  display: block;
+  margin: 9px 0;
+  min-width: 0;
+}
+.connector-studio .cs-tool label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.connector-studio :is(select, input[type="number"], textarea) {
+  font: inherit;
+  display: block;
+  margin-top: 6px;
+  color: var(--navy);
+  border: 1px solid #ccd2e2;
+  border-radius: 9px;
+  background: white;
+  padding: 10px;
+  width: 100%;
+}
+.connector-studio input[type="checkbox"] {
+  accent-color: var(--blue);
+  margin-right: 6px;
+}
+.connector-studio code {
+  display: block;
+  color: #596282;
+  font-size: 12px;
+}
+.connector-studio summary {
+  cursor: pointer;
+  color: var(--blue-dark);
+  padding: 9px 0;
+}
+.connector-studio :is(pre, textarea) {
+  background: var(--surface-soft);
+  font: 12px/1.6 monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 15px;
+}
+.connector-studio textarea {
+  height: 390px;
+  margin: 16px 0;
+}
+.connector-studio .cs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(225px, 100%), 1fr));
+  gap: 12px;
+}
+@media (max-width: 700px) {
+  .connector-studio .page-heading {
+    flex-direction: column;
+    gap: 14px;
+  }
+  .connector-studio .cs-tool {
+    gap: 4px;
+  }
+  .connector-studio .cs-steps {
+    gap: 5px;
+  }
+  .connector-studio .cs-steps button {
+    padding: 8px;
+  }
+}
+.connector-studio .cs-system label {
+  color: #e7ebff;
+}
+.connector-studio .cs-tool label {
+  flex-direction: row;
+  cursor: pointer;
+}
+.connector-studio input[type="checkbox"] {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  min-height: 0;
+  padding: 0;
+  vertical-align: middle;
+}
+.connector-studio .cs-tool b {
+  font-size: 15px;
+}
+.connector-studio .cs-tool code {
+  margin-top: 2px;
+}
+.connector-studio .cs-import {
+  background: #eef7ff;
+  padding: 18px;
+  border-radius: 14px;
+  margin-bottom: 22px;
+  color: #17365c;
+}
+.connector-studio .cs-import h2 {
+  margin: 6px 0;
+}
+.connector-studio .cs-import textarea {
+  height: 130px;
+}
+.connector-studio input,
+.connector-studio select {
+  max-width: 100%;
+}
+.connector-studio [role="alert"] {
+  color: #aa2934;
+}
+.connector-studio .cs-grid label input:not([type="checkbox"]) {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  width: 100%;
+}
