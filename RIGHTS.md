@@ -1,7 +1,7 @@
-# Distribution hold
+# Rights and scope
 
-This is an unpublished evaluation candidate. No open-source license has been granted. No permission to publish, redistribute or sublicense is implied. Keep private pending rights-holder clearance. The project uses private=true and UNLICENSED in package.json to prevent accidental npm publication.
+The project owner confirmed distribution rights and authorized Apache-2.0 for this candidate. See LICENSE for the complete terms. This statement records the owner's authorization. It is not an independent legal opinion or a transfer of copyright.
 
-The candidate adapts generic planning, import, presentation and compilation components previously developed in a private pilot. It adds a standalone synthetic test runtime and release tooling. Git history starts here. Extraction and a new history cannot establish ownership. No blanket license for the original project was identified. Confirm the legal owner, contributor and contractor rights, any assignments or third-party restrictions and the proposed project name in writing. Review the complete candidate and obtain permission for external evaluation separately where needed.
+The original components include the generic planning UI, schema importer, policy compiler, synthetic test server and release tooling. The earlier private candidate remains archived with its original metadata. Use the licensed release tree for distribution. No rights to unrelated systems, confidential data, credentials or trademarks are conveyed. Third-party code is subject to its own terms in THIRD_PARTY_NOTICES.txt.
 
-Apache License 2.0 is proposed for its explicit patent grant and notice provisions. This is a recommendation only. After approval record the correct copyright holder and year, add the approved license and notices, reconcile package metadata, regenerate the SBOM, rebuild and retest before public release. Third-party software remains governed by its own licenses.
+When redistributing, include LICENSE, preserve applicable notices and identify modified files as required by the license. Review generated drafts and the rights to any input separately. The owner's approval to publish the project externally is a separate operational decision.

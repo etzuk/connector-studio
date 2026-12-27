@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
 import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import YAML from "yaml";
 import { hash } from "./compiler.js";
 import sample from "./retail.json" with { type: "json" };

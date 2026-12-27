@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 // Contract exercise only. No transport, no host telemetry and no live credentials.
 const fixture = {
   totalSales: 4250,

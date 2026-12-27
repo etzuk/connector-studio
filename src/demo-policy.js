@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import { z } from "zod";
 import { hash } from "./studio/compiler.js";
 import { syntheticPreview } from "./studio/preview.js";

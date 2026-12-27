@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import { readFileSync } from "node:fs";
 const templates = Object.fromEntries(
   ["cloud.tf", "secret.tf"].map((name) => [

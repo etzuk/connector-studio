@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 variable "secret_id" { type = string }
 variable "secret_version" {
   type = string

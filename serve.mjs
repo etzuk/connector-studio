@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import { createServer } from "node:http";
 import { readFileSync } from "node:fs";
 const routes = new Map([

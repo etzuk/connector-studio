@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:78cd1de6-2234-4f86-b7f0-333d126c1a4d",
+  "serialNumber": "urn:uuid:57b40e5b-4c12-4843-a2b7-3c7490b42b96",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-27T06:20:46.163Z",
+    "timestamp": "2026-12-27T06:26:22.395Z",
     "lifecycles": [
       {
         "phase": "build"
@@ -19,19 +19,26 @@
       }
     ],
     "component": {
-      "bom-ref": "connector-studio-local@0.1.0-rc.1",
+      "bom-ref": "connector-studio-local@0.1.0-rc.2",
       "type": "library",
       "name": "connector-studio",
-      "version": "0.1.0-rc.1",
+      "version": "0.1.0-rc.2",
       "scope": "required",
-      "purl": "pkg:npm/connector-studio-local@0.1.0-rc.1",
+      "purl": "pkg:npm/connector-studio-local@0.1.0-rc.2",
       "properties": [
         {
           "name": "cdx:npm:package:private",
           "value": "true"
         }
       ],
-      "externalReferences": []
+      "externalReferences": [],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
     }
   },
   "components": [
@@ -3706,7 +3713,7 @@
   ],
   "dependencies": [
     {
-      "ref": "connector-studio-local@0.1.0-rc.1",
+      "ref": "connector-studio-local@0.1.0-rc.2",
       "dependsOn": [
         "@modelcontextprotocol/sdk@1.32.3",
         "@noble/hashes@2.5.1",

@@ -1,6 +1,6 @@
-# Connector Studio · 0.1.0-rc.1
+# Connector Studio · 0.1.0-rc.2
 
-Private release candidate for a customer-run connector planner. Use the included fictional shop to design a read-only tool, review its disclosure policy and test it with a real MCP client over stdio. Publication and licensing are pending. See RIGHTS.md before sharing.
+Private release candidate for a customer-run connector planner. Use the included fictional shop to design a read-only tool, review its disclosure policy and test it with a real MCP client over stdio. This candidate is licensed under [Apache-2.0](LICENSE). Public release is pending.
 
 ## First run
 
@@ -44,3 +44,11 @@ The optional Agent Registry export provides minimal tool descriptions and read-o
 Run `npm test` and `npm run demo`. For the UI test start the app, then run `npx playwright install chromium` followed by `npm run ui` in another terminal. Alternatively set CHROMIUM_PATH to an installed Chromium executable. The test uses a fresh browser context, the loopback entry point and the downloaded policy.
 
 See SECURITY.md for trust boundaries, RELEASE.md for scope and THIRD_PARTY_NOTICES.txt for dependency licenses.
+
+## License and attribution
+
+The original work in this version is licensed under the Apache License, Version 2.0. Copyright remains with the respective rights holders. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [RIGHTS.md](RIGHTS.md). Third-party components retain their own licenses. Preserve the accompanying notices when redistributing. The package is marked private to avoid accidental npm publication. No warranty is provided.
+
+## Rebuild the release archives
+
+From a clean Linux checkout of the candidate tag, use the same Node 24.22.3 and npm 11.19.1 versions with Python 3. Run `npm ci --ignore-scripts`, `npm run build`, then `python3 scripts/package.py ../out`. This uses the tracked inventory snapshot and the three freshly built assets. Compare their ZIP hashes with the separately supplied SHA256SUMS file. The ZIP entries use fixed metadata and no compression. Inventory timestamps and serial numbers are fixed at release preparation in the committed SBOM.

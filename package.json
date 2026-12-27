@@ -1,8 +1,8 @@
 {
   "name": "connector-studio-local",
   "private": true,
-  "version": "0.1.0-rc.1",
-  "license": "UNLICENSED",
+  "version": "0.1.0-rc.2",
+  "license": "Apache-2.0",
   "type": "module",
   "engines": {
     "node": ">=24"

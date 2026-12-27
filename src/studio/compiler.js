@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import { z } from "zod";
 import { read } from "#templates";
 import { sha256 } from "@noble/hashes/sha2.js";

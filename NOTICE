@@ -1,0 +1,10 @@
+Connector Studio
+
+The original code in this release is made available under the Apache License,
+Version 2.0. It includes adaptations of the original standalone planning pilot.
+
+The distribution includes third-party software. See THIRD_PARTY_NOTICES.txt
+for the copyright, license and attribution notices for these components,
+including the components bundled into the browser application. Retain that
+file with the distribution. Dependency names identify their respective
+projects and do not imply endorsement.

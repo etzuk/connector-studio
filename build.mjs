@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import { build } from "esbuild";
 import { writeFileSync, mkdirSync } from "node:fs";
 const out = process.argv[2] || "dist";
