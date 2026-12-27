@@ -1,6 +1,8 @@
 # Connector Studio · 0.1.0-rc.2
 
-Private release candidate for a customer-run connector planner. Use the included fictional shop to design a read-only tool, review its disclosure policy and test it with a real MCP client over stdio. This candidate is licensed under [Apache-2.0](LICENSE). Public release is pending.
+[Public pre-release](https://github.com/etzuk/connector-studio/releases/tag/v0.1.0-rc.2) for a customer-run connector planner. Use the included fictional shop to design a read-only tool, review its disclosure policy and test it with a real MCP client over stdio. This candidate is licensed under [Apache-2.0](LICENSE). Live GCP, real OAuth and production connections to external assistants remain untested.
+
+[Download the evaluation ZIP](https://github.com/etzuk/connector-studio/releases/download/v0.1.0-rc.2/connector-studio-0.1.0-rc.2-evaluation.zip) to try the prebuilt dashboard. The tagged archives retain their original pre-publication documentation.
 
 ## First run
 
